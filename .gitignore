@@ -1,0 +1,4 @@
+*.tar.gz
+backup.log
+ci.log
+ci_workspace/
